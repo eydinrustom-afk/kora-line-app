@@ -1,0 +1,14 @@
+{
+  "appId": "com.koralinearab.app",
+  "appName": "كورة لاين العرب",
+  "webDir": "www",
+  "server": {
+    "url": "https://koralinearab.blogspot.com",
+    "cleartext": false
+  },
+  "plugins": {
+    "AdMob": {
+      "initializeForTesting": true
+    }
+  }
+}
