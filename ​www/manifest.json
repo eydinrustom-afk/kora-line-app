@@ -1,0 +1,10 @@
+{
+  "name": "كورة لاين العرب",
+  "short_name": "كورة لاين",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b162a",
+  "theme_color": "#0b162a"
+}
